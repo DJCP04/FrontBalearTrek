@@ -1,0 +1,39 @@
+.trek-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 1.5rem;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  display: block;
+}
+
+.trek-card:hover {
+  border: 1px solid rgba(255,255,255,0.4);
+  transform: translateY(-4px);
+}
+
+.trek-thumb {
+  height: 140px;
+  background: rgba(255,255,255,0.08);
+  margin-bottom: 1rem;
+}
+
+.trek-title {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.trek-desc {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: 0.5rem;
+}
+
+.trek-meta {
+  display: flex;
+  gap: 6px;
+  margin-top: 0.6rem;
+  flex-wrap: wrap;
+}

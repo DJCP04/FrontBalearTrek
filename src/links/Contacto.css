@@ -1,0 +1,249 @@
+:root {
+  --primary-green: #2ecc71;
+  --dark-green: #27ae60;
+  --text-main: #1a1a1a;
+  --text-muted: #666;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.balear-treks-page {
+  min-height: 100vh;
+  background: var(--bg-light);
+  color: var(--text-main);
+  font-family: Inter, sans-serif;
+}
+
+.section-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* NAVBAR */
+.bt-navbar {
+  height: 80px;
+  background: var(--white);
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  text-decoration: none;
+  color: inherit;
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.nav-logo:visited {
+  color: inherit;
+}
+
+.nav-logo:hover {
+  opacity: 0.85;
+}
+
+.logo-green {
+  color: var(--primary-green);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--primary-green);
+}
+
+.nav-btn {
+  background: var(--primary-green);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* CONTENIDO */
+.bt-catalog {
+  margin-bottom: 20px;
+}
+
+.bt-catalog h2 {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.textForm {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* FORM */
+.contact-form {
+  margin: 28px auto 0;
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  max-width: 700px;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.contact-form input,
+.contact-form textarea {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #e3e3e3;
+  font-size: 0.95rem;
+  outline: none;
+  background: #fafafa;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    background-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--primary-green);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.15);
+}
+
+.contact-form textarea {
+  width: 100%;
+  min-width: 100%;
+  resize: none;
+}
+
+.filter-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(46, 204, 113, 0.3);
+}
+
+.submit-message {
+  margin-top: 1rem;
+  text-align: center;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(46, 204, 113, 0.1);
+  color: var(--dark-green);
+  font-weight: 500;
+}
+
+/* FOOTER */
+.bt-footer {
+  background: var(--white);
+  padding: 50px 0 30px;
+  border-top: 1px solid #eee;
+  text-align: center;
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-brand {
+  font-size: 1.5rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.copyright {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-container {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .contact-form {
+    padding: 1.2rem;
+  }
+}

@@ -1,0 +1,8 @@
+.nav-links a.active-link {
+  color: #2ecc71 !important;
+  font-weight: 700;
+}
+
+.nav-links a.active-link:hover {
+  color: #27ae60 !important;
+}

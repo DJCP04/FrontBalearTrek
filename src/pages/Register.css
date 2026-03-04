@@ -1,0 +1,81 @@
+/* Panel de registro más compacto */
+.register-panel {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  padding: 2rem 2.5rem; /* Reducido de 3.5rem */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  width: 100%;
+  max-width: 550px; /* Un poco más estrecho */
+  margin: auto;
+}
+
+.main-title {
+  font-size: 1.2rem; /* Reducido de 2.5rem */
+  margin-bottom: 1rem;
+  letter-spacing: 4px;
+}
+
+/* Rejilla más apretada */
+.grid-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap:50px  ;
+}
+
+.input-group {
+  margin-bottom: 0.8rem; /* Espacio mínimo entre filas */
+ 
+}
+
+.input-group label {
+  font-size: 0.65rem; /* Texto más pequeño */
+  letter-spacing: 1.5px;
+  margin-bottom: 0.3rem;
+}
+
+.input-group input {
+  padding: 8px 12px; /* Inputs menos altos */
+  font-size: 0.85rem;
+   background-color: grey;
+}
+
+/* Botón más ajustado */
+.primary-button {
+  padding: 12px 30px; 
+  font-size: 0.75rem;
+}
+
+.secondary-link {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+}
+.minimal-footer {
+  padding: 2rem 10%;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.footer-links {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-links a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
